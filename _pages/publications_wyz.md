@@ -44,14 +44,9 @@ Cognitive Computing.
 1. [**Ad Hoc Networks 2025**] Ming Li, Furong Xu, Yuqin Wu, Jianshan Zhang, Weitao Xu, **Yuezhong Wu**, "Real-time task dispatching and scheduling in serverless edge computing", Ad Hoc Networks, Volume 174, 2025.
 1. [**Food Chemistry 2025**] Chencheng Wei, Jiheng Zhang, Gaozheng Li, Yi Zhong, Zhaoting Ye, Handong Wang, Kezhi Li, Yuanzi Wu, **Yuezhong Wu**, Heng Luo, Qi Sun, Zuquan Weng, "Rapid and non-destructive detection of formaldehyde adulteration in shrimp based on deep learning-assisted portable Raman spectroscopy", Food Chemistry, 2025.
 1. [**IEEE OJ-ITS 2024**] Minyu Shen, Chaojing Li, **Yuezhong Wu**, Xiaowen Bi, Feng Xiao, "An Extensible Python Open-Source Simulation Platform for Developing and Benchmarking Bus Holding Strategies", IEEE Open Journal of Intelligent Transportation Systems, 2024.
-1. [**TMC 2024**] Huanqi Yang, Di Duan, Hongbo Liu, Chengwen Luo, **Yuezhong Wu**, Wei Li, Albert Y Zomaya,
-Linqi Song, Weitao Xu. “Scenario-Adaptive Key Establishment Scheme for LoRa-enabled IoV Communications”, IEEE Transactions on Mobile Computing, 2024.
-1. [**IoTJ 2024**] **Yuezhong Wu**, Wei Song, Yanxiang Wang, Dong Ma, Weitao Xu, Mahbub Hassan, and Wen Hu,
-“VibMilk: Non-intrusive Milk Spoilage Detection via Smartphone Vibration”, IEEE Internet of Things Journal,
-2024.
-1. [**Food Control 2024**] Chencheng Wei, Handong Wang, Gaozheng Li, Jianhua Li, Fang Zhang, ,
-Zuquan Weng<sup>&dagger;</sup>, “Multiplex detection methods for mycotoxins in agricultural products: A systematic review”,
-Food Control, 2024.
+1. [**TMC 2024**] Huanqi Yang, Di Duan, Hongbo Liu, Chengwen Luo, **Yuezhong Wu**, Wei Li, Albert Y Zomaya, Linqi Song, Weitao Xu. “Scenario-Adaptive Key Establishment Scheme for LoRa-enabled IoV Communications”, IEEE Transactions on Mobile Computing, 2024.
+1. [**IoTJ 2024**] **Yuezhong Wu**, Wei Song, Yanxiang Wang, Dong Ma, Weitao Xu, Mahbub Hassan, and Wen Hu, “VibMilk: Non-intrusive Milk Spoilage Detection via Smartphone Vibration”, IEEE Internet of Things Journal, 2024.
+1. [**Food Control 2024**] Chencheng Wei, Handong Wang, Gaozheng Li, Jianhua Li, Fang Zhang, Yuezhong Wu<sup>&dagger;</sup>, Zuquan Weng<sup>&dagger;</sup>, “Multiplex detection methods for mycotoxins in agricultural products: A systematic review”, Food Control, 2024.
 1. [**TOSN 2023**] Qi Lin, Shuhua Peng, **Yuezhong Wu**, Jun Liu, Hong Jia, Wen Hu, Mahbub Hassan, Aruna
 Seneviratne, Chun H Wang “Subject-Adaptive Loose-Fitting Smart Garment Platform for Human Activity Recognition”, ACM Transactions on Sensor Networks.
 1. [**IoTJ 2022**] Wei Song, Hong Jia, Min Wang, **Yuezhong Wu**, Wanli Xue, Chun Tung Chou, Jiankun Hu, Wen
