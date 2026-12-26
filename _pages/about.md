@@ -8,12 +8,14 @@ redirect_from:
 ---
 <div style="width: 100%;font-size:18x">
 I am currently an Assistant Professor at the College of Computer and Data Science at Fuzhou University. I obtained my Ph.D. degree from the School of Computer Science and Engineering, the University of New South Wales (UNSW), supervised by <a href="https://github.com/wenh77/Website/wiki">Prof. Wen Hu</a> and <a href="https://cgi.cse.unsw.edu.au/~mahbub/">Prof. Mahbub Hassan</a>. Mahbub Hassan. I received my M.S. degree (Computer Science and Technology) from the School of Computer Science and Technology at the University of Science and Technology of China (USTC) in 2016. I received my B.E. degree （Software Engineering） from the School of Information Science and Technology at Southwest Jiaotong University (SWJTU) in 2013. I am an IEEE Member.
+
+My research interests include the Artificial Intelligence of Things (AIoT), Mobile Computing, Wearable Computing and the end-to-end system design, implementation, and evaluation of all the above topics.
 </div>
 <br/>
 
 **Email**: yuezhongwu1991@gmail.com, yuezhong.wu@fzu.edu.cn
 
- <br/>
+ <!-- <br/>
 <div style="display: flex; justify-content: space-between;line-height:1">
 
 <div style="width: 30%;">
@@ -44,7 +46,7 @@ I am currently an Assistant Professor at the College of Computer and Data Scienc
     <li><font size=2>Assistant Professor, 2023-Now</font> <br> <font size=2>Fuzhou University (FZU), China</font></li>
   </ul>
 </div>
-</div>
+</div> -->
 
 News
 ======
