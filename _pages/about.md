@@ -16,39 +16,6 @@ My research interests include the Artificial Intelligence of Things (AIoT), Mobi
 
 **Email**: yuezhongwu1991@gmail.com, yuezhong.wu@fzu.edu.cn
 
- <!-- <br/>
-<div style="display: flex; justify-content: space-between;line-height:1">
-
-<div style="width: 30%;">
-  <h1>Interests</h1>
-  <ul>
-    <li><font size=2>🔗 Internet-of-Things (IoT), AIoT</font></li>
-    <li><font size=2>🌐 Cyber-physical Systems</font></li>
-    <li><font size=2>🌏 Ubiquitous Computing</font></li>
-    <li><font size=2>📲 Mobile Computing</font></li>
-    <li><font size=2>⌚ Wearable Computing</font></li>
-    <li><font size=2>🧏🏻‍♀️ Pervasive Sensing, Vibration Sensing</font></li>
-    <li><font size=2>🛠️ The end-to-end system design, implementation, and evaluation of all the above topics</font></li>
-  </ul>
-</div>
-
-<div style="width: 30%;">
-  <h1>Education</h1>
-  <ul>
-    <li><font size=2>🎓PhD in Computer Science and Engineering, 2023</font> <br> <font size=2>University of New South Wales (UNSW)</font></li>
-    <li><font size=2>🎓M.S. in Computer Science and Technology, 2016</font> <br> <font size=2>University of Science and Technology of China (USTC)</font></li>
-    <li><font size=2>🎓B.S. in Software Engineering, 2013</font> <br> <font size=2>Southwest Jiaotong University (SWJTU)</font></li>
-  </ul>
-</div>
-
-<div style="width: 30%;">
-  <h1>Experience</h1>
-  <ul>
-    <li><font size=2>Assistant Professor, 2023-Now</font> <br> <font size=2>Fuzhou University (FZU), China</font></li>
-  </ul>
-</div>
-</div> -->
-
 News
 ======
 - 2026.12 ------ Invited to serve as an Associate Editor @ PACM IMWUT
