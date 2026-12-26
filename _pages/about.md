@@ -12,7 +12,6 @@ I am currently an Assistant Professor at the College of Computer and Data Scienc
 <br/>
 My research interests include the Artificial Intelligence of Things (AIoT), Mobile Computing, Wearable Computing and the end-to-end system design, implementation, and evaluation of all the above topics.
 </div>
-<br/>
 
 **Email**: yuezhongwu1991@gmail.com, yuezhong.wu@fzu.edu.cn
 
